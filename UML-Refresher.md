@@ -1,5 +1,3 @@
-[![next](next.png)](node5.html) [ ![up](up.png)](main.html) [ ![previous](prev.png)](node3.html) [ ![contents](contents.png)](node1.html) [ ![index](index.png)](index.html)  
-**Next:** [Interface](node5.html) **Up:** [PyUt 1.4 help](main.html) **Previous:** [PyUt installation](node3.html)   **[Contents](node1.html)**   **[Index](index.html)**  
 
 <a name="CHILD_LINKS">**Subsections**</a>
 
@@ -91,7 +89,6 @@ A use cases diagram represents the system requirements. This explain what the sy
 
 * * *
 
-[![next](next.png)](node5.html) [ ![up](up.png)](main.html) [ ![previous](prev.png)](node3.html) [ ![contents](contents.png)](node1.html) [ ![index](index.png)](index.html)  
-**Next:** [Interface](node5.html) **Up:** [PyUt 1.4 help](main.html) **Previous:** [PyUt installation](node3.html)   **[Contents](node1.html)**   **[Index](index.html)**
+
 
 <address>Dutoit Cedric 2003-06-29</address>
