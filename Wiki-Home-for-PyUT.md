@@ -4,11 +4,11 @@
     <img width="201" height="170" align="BOTTOM" border="0" src="pics/pyut-logo.png" alt="pyut-logo.png">
 </div>
 
+    href="node1.html - [Contents](node1.md)
+    href="node2.html - Introduction
+    href="node3.html - _PyUt_ Installation
 
 <ul>
-    <li><a name="tex2html19" href="node1.html">Contents</a>
-    <li><a name="tex2html20" href="node2.html">Introduction</a>
-    <li><a name="tex2html21" href="node3.html"><i>PyUt</i> Installation</a>
         <ul>
             <li><a name="tex2html22" href="node3.html#SECTION00031000000000000000">Prerequisites</a>
             <li><a name="tex2html23" href="node3.html#SECTION00032000000000000000">Installation</a>
