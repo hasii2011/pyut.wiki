@@ -4,7 +4,7 @@
     *   [Windows](node3.html#SECTION00031100000000000000)
     *   [Linux](node3.html#SECTION00031200000000000000)  
 
-*   [Installation](node3.html#SECTION00032000000000000000)
+*   [Installation](Installation)
     *   [Windows](node3.html#SECTION00032100000000000000)
 
 * * *
