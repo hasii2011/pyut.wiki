@@ -1,59 +1,5 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
 
-<!--Converted with jLaTeX2HTML 2002 (1.62) JA patch-1.4
-patched version by:  Kenshi Muto, Debian Project.
-LaTeX2HTML 2002 (1.62),
-original version by:  Nikos Drakos, CBLU, University of Leeds
-* revised and updated by:  Marcus Hennecke, Ross Moore, Herb Swan
-* with significant contributions from:
-  Jens Lippmann, Marek Rouchal, Martin Wilck and others -->
-<HTML>
-<HEAD>
-    <TITLE>Contents</TITLE>
-    <META NAME="description" CONTENT="Contents">
-    <META NAME="keywords" CONTENT="main">
-    <META NAME="resource-type" CONTENT="document">
-    <META NAME="distribution" CONTENT="global">
-
-    <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
-    <META NAME="Generator" CONTENT="jLaTeX2HTML v2002 JA patch-1.4">
-    <META HTTP-EQUIV="Content-Style-Type" CONTENT="text/css">
-
-    <LINK REL="STYLESHEET" HREF="main.css">
-
-    <LINK REL="next" HREF="node2.html">
-    <LINK REL="previous" HREF="main.html">
-    <LINK REL="up" HREF="main.html">
-    <LINK REL="next" HREF="node2.html">
-</HEAD>
-
-<BODY>
-<!--Navigation Panel-->
-<A NAME="tex2html50" HREF="node2.html">
-    <IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png">
-</A>
-<A NAME="tex2html46" HREF="main.html">
-    <IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png">
-</A>
-<A NAME="tex2html40" HREF="main.html">
-    <IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png">
-</A>
-<A NAME="tex2html48" HREF="index.html">
-    <IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png">
-</A>
-
-<BR>
-<B> Next:</B> <A NAME="tex2html51" HREF="node2.html">Introduction</A>
-<B> Up:</B> <A NAME="tex2html47" HREF="main.html">PyUt 1.4 help</A>
-<B> Previous:</B> <A NAME="tex2html41" HREF="main.html">PyUt 1.4 help</A>&nbsp<B>
-    <A NAME="tex2html49" HREF="index.html">Index</A></B>
-<BR>
-<BR>
-<!--End of Navigation Panel-->
-<BR>
-
-<H2><A NAME="SECTION00010000000000000000">
-    Contents</A>
+<H2><A NAME="SECTION00010000000000000000">Contents</A>
 </H2>
 <!--Table of Contents-->
 
@@ -111,14 +57,3 @@ original version by:  Nikos Drakos, CBLU, University of Leeds
     <LI><A NAME="tex2html71"
            HREF="node7.html">About this document ...</A>
 </UL>
-<!--End of Table of Contents-->
-
-<P>
-    <BR>
-<HR>
-<ADDRESS>
-    Dutoit Cedric
-    2003-06-29
-</ADDRESS>
-</BODY>
-</HTML>
