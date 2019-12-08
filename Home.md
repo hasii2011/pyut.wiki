@@ -9,7 +9,7 @@
     * [PyUt Installation](Installation)
     * Prerequisites
     * [Installation](node3)
-* UML Refresher
+* [UML Refresher](UML Refresher)
     * Class diagrams
     * Use case diagrams
     * Interface
