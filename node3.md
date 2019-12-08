@@ -20,7 +20,7 @@ You have two alternatives on Windows, download the executable file which is an i
 
 ### <a name="SECTION00031200000000000000">Linux</a>
 
-For Linux (or Unix) platform, you will need to have _Python 3,7_ and _wxPython 4.0.6_ installed. For download location, see Windows prerequisites.
+For Linux (or Unix) platform, you will need to have _Python 3.7_ and _wxPython 4.0.6_ installed. For download location, see Windows prerequisites.
 
 ## <a name="SECTION00032000000000000000">Installation</a>
 
