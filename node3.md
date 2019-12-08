@@ -1,6 +1,3 @@
-[![next](next.png)](node4.html) [ ![up](up.png)](main.html) [ ![previous](prev.png)](node2.html) [ ![contents](contents.png)](node1.html) [ ![index](index.png)](index.html)  
-**Next:** [UML reminder](node4.html) **Up:** [PyUt 1.4 help](main.html) **Previous:** [Introduction](node2.html)   **[Contents](node1.html)**   **[Index](index.html)**  
-
 <a name="CHILD_LINKS">**Subsections**</a>
 
 *   [Prerequisites](node3.html#SECTION00031000000000000000)
