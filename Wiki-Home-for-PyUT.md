@@ -4,9 +4,9 @@
     <img width="201" height="170" align="BOTTOM" border="0" src="pics/pyut-logo.png" alt="pyut-logo.png">
 </div>
 
-    href="node1.html - [Contents](node1.md)
-    href="node2.html - Introduction
-    href="node3.html - _PyUt_ Installation
+    href=node1.html - [Contents](node1.md)
+    href=node2.html - Introduction
+    href=node3.html - _PyUt_ Installation
 
 <ul>
         <ul>
