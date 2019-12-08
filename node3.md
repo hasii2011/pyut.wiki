@@ -16,7 +16,7 @@
 ### <a name="SECTION00031100000000000000"></a><a name="PREWIN"></a>  
 Windows
 
-You have two alternatives on Windows, download the executable file which is an installer (<font size="-1">PyutSetupXXX.exe</font>) or work with sources (or CVS files). First option will require nothing to be preinstalled. For the second alternative, you will have to install _Python 2.2_[<sup>1</sup>](footnode.html#foot171)and at least _wxPython 2.3.4_[<sup>2</sup>](footnode.html#foot172).
+You have two alternatives on Windows, download the executable file which is an installer (<font size="-1">PyutSetupXXX.exe</font>) or work with sources (or CVS files). First option will require nothing to be preinstalled. For the second alternative, you will have to install _Python 3.7_[<sup>1</sup>](footnode.html#foot171)and at least _wxPython 4.0.6_[<sup>2</sup>](footnode.html#foot172).
 
 ### <a name="SECTION00031200000000000000">Linux</a>
 
