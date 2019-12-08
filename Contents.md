@@ -2,7 +2,7 @@
 
 ## <a name="SECTION00010000000000000000">Contents</a>
 
-*   [Introduction](node2.html)
+*   [Introduction](Introduction)
 *   [PyUt installation](node3.html)
     *   [Prerequisites](node3.html#SECTION00031000000000000000)
     *   [Installation](node3.html#SECTION00032000000000000000)  
