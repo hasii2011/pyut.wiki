@@ -6,7 +6,7 @@
 
 
 * [Contents](node1)
-* Introduction
+* [Introduction](Introduction)
     * _PyUt_ Installation
     * Prerequisites
     * [Installation](node3)
