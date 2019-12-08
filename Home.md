@@ -5,7 +5,6 @@
 </div>
 
 
-* [Contents](node1)
 * [Introduction](Introduction)
     * _PyUt_ Installation
     * Prerequisites
