@@ -5,7 +5,7 @@
 </div>
 
 
-* [Contents](node1.md)
+* [Contents](node1)
 * Introduction
     * _PyUt_ Installation
     * Prerequisites
