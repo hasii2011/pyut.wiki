@@ -48,8 +48,3 @@ You can download the current development sources with the two following steps :
 To run _PyUt_, go in the directory <font size="-1">$PYUTPATH/src</font> [<sup>3</sup>](footnode.html#foot173) and type <font size="-1">python pyut.pyw</font> in a console or double-click on it in Windows.
 
 * * *
-
-[![next](next.png)](node4.html) [ ![up](up.png)](main.html) [ ![previous](prev.png)](node2.html) [ ![contents](contents.png)](node1.html) [ ![index](index.png)](index.html)  
-**Next:** [UML reminder](node4.html) **Up:** [PyUt 1.4 help](main.html) **Previous:** [Introduction](node2.html)   **[Contents](node1.html)**   **[Index](index.html)**
-
-<address>Dutoit Cedric 2003-06-29</address>
