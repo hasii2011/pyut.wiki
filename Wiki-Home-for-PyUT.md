@@ -6,7 +6,7 @@
 
 
 <ul>
-    <li><A NAME="tex2html19" HREF="node1.html">Contents</A>
-    <li><A NAME="tex2html20" HREF="node2.html">Introduction</A>
-    <li><A NAME="tex2html21" HREF="node3.html"><I>PyUt</I> installation</A>
+    <li><A NAME="tex2html19" hef="node1.html">Contents</A>
+    <li><A NAME="tex2html20" href="node2.html">Introduction</A>
+    <li><A NAME="tex2html21" href="node3.html"><I>PyUt</I> installation</A>
 <ul>
