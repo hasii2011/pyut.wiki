@@ -6,7 +6,7 @@
 
 
 * [Introduction](Introduction)
-    * _PyUt_ Installation
+    * [PyUt Installation](Installation)
     * Prerequisites
     * [Installation](node3)
 * UML Refresher
