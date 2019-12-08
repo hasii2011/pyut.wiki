@@ -1,11 +1,11 @@
 <a name="CHILD_LINKS">**Subsections**</a>
 
-*   [Prerequisites](node3.html#SECTION00031000000000000000)
-    *   [Windows](node3.html#SECTION00031100000000000000)
-    *   [Linux](node3.html#SECTION00031200000000000000)  
+*   Prerequisites
+    *   Windows
+    *   Linux
 
 *   [Installation](Installation)
-    *   [Windows](node3.html#SECTION00032100000000000000)
+    *   Windows
 
 * * *
 
