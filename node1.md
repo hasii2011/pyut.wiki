@@ -1,5 +1,4 @@
-[![next](next.png) ](node2.html) [ ![up](up.png) ](main.html) [ ![previous](prev.png) ](main.html) [![index](index.png)](index.html)   
-**Next:** [Introduction](node2.html) **Up:** [PyUt 1.4 help](main.html) **Previous:** [PyUt 1.4 help](main.html)  **[Index](index.html)**  
+
 
 ## <a name="SECTION00010000000000000000">Contents</a>
 
