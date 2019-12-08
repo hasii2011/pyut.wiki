@@ -9,7 +9,7 @@
 * Introduction
     * _PyUt_ Installation
     * Prerequisites
-    * Installation
+    * [Installation](node3.md)
 * UML Refresher
     * Class diagrams
     * Use case diagrams
