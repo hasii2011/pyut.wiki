@@ -7,8 +7,8 @@
 * [PyUt Installation](Installation)
 * [UML Refresher](UML-Refresher)
 * [Interface](Interface)
-    * <a href = "Interface#InterfaceMenu">User Interface</a>
-    * Menus
+    * User Interface
+    * <a href = "Interface#InterfaceMenu">Menus</a>
     * Toolbar
 * A Guided sample
     * In the beginning, there was... nothing
