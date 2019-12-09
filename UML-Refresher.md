@@ -12,7 +12,7 @@ UML stands for _Unified Modeling Language_. It's a standard notation to model pr
 
 ## <a name="SECTION00041000000000000000">Class diagrams</a>
 
-A class diagram consists of a set of entities representing classes, notes and others items. More information is given in figure CLASSUML.
+A class diagram consists of a set of entities representing classes, notes and others items. More information is given in the following figure.
 
 
 
