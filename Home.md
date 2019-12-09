@@ -6,7 +6,7 @@
 * [Introduction](Introduction)
 * [PyUt Installation](Installation)
 * [UML Refresher](UML-Refresher)
-* Interface
+* [Interface](Interface)
     * User Interface
     * Menus
     * Toolbar
