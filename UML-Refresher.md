@@ -8,7 +8,7 @@
 
 # <a name="SECTION00040000000000000000">UML reminder</a>
 
-UML stands for _Unified Modeling Language_. It's a standard notation to model problems and may be considered like the reference in object modelisation. The following diagrams are on the Rational Rose web site[<sup>4</sup>](footnode.html#foot278). For a full UML refresher or to see the actual UML standard, see <tt>[http://www.uml.org](http://www.uml.org)</tt>.
+UML stands for _Unified Modeling Language_. It's a standard notation to model problems and may be considered like the reference in object modeling. The following diagrams are on the Rational Rose web site[<sup>4</sup>](footnode.html#foot278). For a full UML refresher or to see the actual UML standard, see <tt>[http://www.uml.org](http://www.uml.org)</tt>.
 
 ## <a name="SECTION00041000000000000000">Class diagrams</a>
 
