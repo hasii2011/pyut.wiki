@@ -14,21 +14,13 @@ UML stands for _Unified Modeling Language_. It's a standard notation to model pr
 
 A class diagram consists of a set of entities representing classes, notes and others items. More information is given in figure CLASSUML.
 
-<div align="CENTER"><a name="CLASSUML"></a><a name="251"></a>
 
-<table><caption align="BOTTOM">**Figure:** Class diagram reminder</caption>
 
-<tbody>
-
-<tr>
+**Figure:** Class Diagram Refresher
+![A Class Diagram](pics/ClassDiagram.png)
 
 <td>![uml_class1.png](pics/uml_class1.png)</td>
 
-</tr>
-
-</tbody>
-
-</table>
 
 </div>
 
