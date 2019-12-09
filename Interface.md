@@ -8,7 +8,7 @@ When launched, _PyUt_ will look like the following figure:
 
 ![PyUt-3.0-Screenshot](pics/PyUt-3.0-Screenshot.png)
 
-On the left side, you have a *project* tree to see which files are currently opened. The menu gives you access to the basic actions like import/export, cut/copy/paste, ...
+On the left side, you have a *project* tree which displays the currently opened projects and associated diagrams. The menu gives you access to basic actions like import/export, cut/copy/paste, ...
 
 ## Menus
 
