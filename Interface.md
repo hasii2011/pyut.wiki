@@ -68,7 +68,7 @@ Here are the elements of the file menu :
 
 
 
-## Toolbar
+##<a name="InterfaceToolbar">Toolbar</a>
 
 _PyUt_'s toolbar is on the top of the main window.  The followiing figures displays the button actions.
 

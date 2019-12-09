@@ -9,7 +9,7 @@
 * [Interface](Interface)
     * User Interface
     * <a href = "Interface#InterfaceMenu">Menus</a>
-    * Toolbar
+    * <a href = "Interface#InterfaceToolbar">Toolbar</a>
 * A Guided sample
     * In the beginning, there was... nothing
     * Class creation
