@@ -1,21 +1,15 @@
-<div class="super-duper-title" align="center">
-    <i>PyUt 1.4</i>- Python Uml toolkit - Help
-    <br>
-    <img width="201" height="170" alig="bottom" border="0" src="pics/pyut-logo.png" alt="pyut-logo.png">
-</div>
+# *PyUt 1.4* - Python UML Toolkit
+
+![pyut-logo](pics/pyut-logo.png)
 
 
 * [Introduction](Introduction)
-    * [PyUt Installation](Installation)
-    * Prerequisites
-    * [Installation](node3)
+* [PyUt Installation](Installation)
 * [UML Refresher](UML Refresher)
-    * Class diagrams
-    * Use case diagrams
-    * Interface
-        * User Interface
-        * Menus
-        * Toolbar
+* Interface
+    * User Interface
+    * Menus
+    * Toolbar
 * A Guided sample
     * In the beginning, there was... nothing
     * Class creation
