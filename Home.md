@@ -20,4 +20,4 @@
     * Links
     * Saving
     * The end
-* [About this document](About))
+* [About this document](About)
