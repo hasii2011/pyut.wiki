@@ -10,7 +10,7 @@ When launched, _PyUt_ will look like the following figure:
 
 On the left side, you have a *project* tree which displays the currently opened projects and associated diagrams. The menu gives you access to basic actions like import/export, cut/copy/paste, ...
 
-## Menus
+## <a name="InterfaceMenu">Menus</a>
 
 ### File Menu
 
