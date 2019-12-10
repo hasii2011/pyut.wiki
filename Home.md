@@ -13,7 +13,7 @@
     * <a href = "Interface#InterfaceMenu">Menus</a>
     * <a href = "Interface#InterfaceToolbar">Toolbar</a>
 * [Tutorial](Tutorial)
-    * <a href = "Tutorial#ABlankDiagram>A Blank Diagram</a>
+    * <a href = "Tutorial#ABlankDiagram">A Blank Diagram</a>
     * <a href = "Tutorial#TutorialClassCreation">Class Creation</a>
     * <a href = "Tutorial#TutorialNoteCreation">Note Creation</a>
     * <a href = "Tutorial#TutorialActorUseCaseCreation"> Actor and Use Case Creation</a>
