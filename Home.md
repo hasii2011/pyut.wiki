@@ -12,7 +12,7 @@
     * User Interface
     * <a href = "Interface#InterfaceMenu">Menus</a>
     * <a href = "Interface#InterfaceToolbar">Toolbar</a>
-* A Guided sample
+* [Tutorial](Tutorial)
     * In the beginning, there was... nothing
     * Class creation
     * Note creation
