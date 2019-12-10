@@ -2,7 +2,7 @@
 
 This section describes the _PyUt_ Interface and how to use it.
 
-## User Interface
+## <a name="InterfaceUserInterface">User Interface</a>
 
 When launched, _PyUt_ will look like the following figure:
 

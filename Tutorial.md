@@ -4,12 +4,12 @@ This section describes how to make a mixed diagram with classes, use cases, acto
 
 ![TutorialFinal](pics/TutorialFinal.png)
 
-### In the beginning, there was... nothing
+### <a name="TutorialABlankDiagram">A Blank Diagram</a>
 
 Start with a blank diagram
 File *New* or launch _PyUt_
 
-## Class insertion
+## <a name="TutorialClassCreation">Class Creation</a>
 
 The first step is to add the four classes to the diagram. Click on the class icon on the toolbar and place the `Vehicle` class in the top left corner. Now you should see the following class editor dialog:
 
@@ -30,11 +30,11 @@ The first step is to add the four classes to the diagram. Click on the class ico
 
 You should see your first class  on your diagram.  Repeat the same steps to place other three classes on the diagram.
 
-## Note insertion
+## <a name="TutorialNoteCreation">Note Creation</a>
 
 Now we are ready to insert a note to describe the `Vehicle` class. Click on the note tool and place the note on the right of our class.  Enter the note text and press `Ok`. You will see that you can not read the entire text in the note if the text is too long.  Just resize the note to see all text.
 
-### Actor and Use Case Insertion
+##  <a name="TutorialActorUseCaseCreation">Actor and Use Case Creation</a>
 
 We are now ready to place the actor and use cases to describe the interactions between users and the system. 
 
@@ -44,7 +44,7 @@ We are now ready to place the actor and use cases to describe the interactions b
 
 Add two use cases on the right of the actor, with a description of what the actor may do.
 
-## Links
+## <a name="TutorialLinks">Links</a>
 
 In this section, we are going to make links between the different components.
 
@@ -66,7 +66,7 @@ We can redefine or remove link parameters by clicking the link.
 
 This is a basic UML diagram. We can save it, print it, export it, or modify the different components by double-clicking on them.
 
-## Saving
+## <a name="TutorialSavingADiagram">Saving a Diagram</a>
 
 You can now save a diagram using the default _PyUt_ file format `.put` or use a plugin to export your diagram.  The supported plugins are:
 
@@ -77,6 +77,6 @@ You can now save a diagram using the default _PyUt_ file format `.put` or use a 
 *   Export C++ (Generation)
 *   Export BMP, JPG
 
-## The end
+## <a name="TutorialTheEnd">The End</a>
 
 We showed that creating a UML class diagram with _PyUt_ is easy !
