@@ -3,19 +3,25 @@
 ## <a name="Prerequisites">Prerequisites</a>
 
 ### <a name="PrerequisitesMacOsX"> Mac OS X </a>
+None at this time.  On Mac bundled with pyInstall
 
 ### <a name="PrerequisitesWindows"> Windows </a>
+TBD
 
 ### <a name="PrerequisitesLinux">Linux</a>
+TBD
 
 ## <a name="Installation">Installation</a>
 
 
 ### <a name="InstallationMacOsX">Mac OS X</a>
 
+Get the .zip file from here.  
 ### <a name="InstallationWindows">Windows</a>
+TBD
 
 ### <a name="InstallationLinux">Linux</a>
+TBD
 
 ------
 
