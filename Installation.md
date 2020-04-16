@@ -16,7 +16,7 @@ TBD
 
 ### <a name="InstallationMacOsX">Mac OS X</a>
 
-Get the .zip file from here.  
+Get the .zip file from [here](https://github.com/hasii2011/PyUt/releases/tag/4.0).  
 ### <a name="InstallationWindows">Windows</a>
 TBD
 
