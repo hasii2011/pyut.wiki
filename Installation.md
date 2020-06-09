@@ -3,7 +3,7 @@
 ## <a name="Prerequisites">Prerequisites</a>
 
 ### <a name="PrerequisitesMacOsX"> Mac OS X </a>
-None at this time.  On Mac bundled with pyInstall
+None at this time.  On Mac bundled with [py2app 0.21](https://py2app.readthedocs.io/en/latest/)
 
 ### <a name="PrerequisitesWindows"> Windows </a>
 TBD
