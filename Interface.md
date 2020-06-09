@@ -1,10 +1,10 @@
 
 
-This section describes the _PyUt_ Interface and how to use it.
+This section describes the _Pyut_ Interface and how to use it.
 
 ## <a name="InterfaceUserInterface">User Interface</a>
 
-When launched, _PyUt_ will look like the following figure:
+When launched, _Pyut_ will look like the following figure:
 
 ![PyUt-3.0-Screenshot](pics/PyUt-3.0-Screenshot.png)
 

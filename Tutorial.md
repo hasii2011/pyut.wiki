@@ -7,7 +7,7 @@ This section describes how to make a mixed diagram with classes, use cases, acto
 ### <a name="TutorialABlankDiagram">A Blank Diagram</a>
 
 Start with a blank diagram
-File *New* or launch _PyUt_
+File *New* or launch _Pyut_
 
 ## <a name="TutorialClassCreation">Class Creation</a>
 
@@ -79,4 +79,4 @@ You can now save a diagram using the default _PyUt_ file format `.put` or use a 
 
 ## <a name="TutorialTheEnd">The End</a>
 
-We showed that creating a UML class diagram with _PyUt_ is easy !
+We showed that creating a UML class diagram with _Pyut_ is easy !
