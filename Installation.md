@@ -16,7 +16,8 @@ TBD
 
 ### <a name="InstallationMacOsX">Mac OS X</a>
 
-Get the .zip file from [here](https://github.com/hasii2011/PyUt/releases/tag/4.0).  
+Get the 4.0 source .zip file from [here](https://github.com/hasii2011/PyUt/releases/tag/4.0).  
+Get the 5.0 release from [here](https://github.com/hasii2011/PyUt/wiki/releases/Pyut-5.0.zip).  
 ### <a name="InstallationWindows">Windows</a>
 TBD
 
