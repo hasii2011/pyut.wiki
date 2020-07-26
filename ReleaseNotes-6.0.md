@@ -5,9 +5,10 @@ Release Pyut 6.0
 Includes these new features:
 
 - Orthogonal Layout - complete
--  Updated Python Reverse Engineering - no longer loads modules uses Antlr parsing
--  PDF generation is internal now;  Does not depend on external command line tools
--  New UML 2 lollipop interface available - Beta
+- Updated Python Reverse Engineering - no longer loads modules uses Antlr parsing
+- PDF generation is internal now;  Does not depend on external command line tools
+- Additional method to add bend-points to UML Lines
+- New UML 2 lollipop interface available - Beta
 
 
 
