@@ -16,6 +16,7 @@ The following is the actual fix list for this release
 
 
 [171](https://github.com/hasii2011/PyUt/issues/171)	Alternate method of adding a bend
+
 [168](https://github.com/hasii2011/PyUt/issues/168)	Platform Independent PDF generation
 [167](https://github.com/hasii2011/PyUt/issues/167)	Remove non-printable characters in files
 [166](https://github.com/hasii2011/PyUt/issues/166)	Generate Images Does not work
