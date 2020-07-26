@@ -4,7 +4,7 @@
 
 ### <a name="InstallationMacOsX">Mac OS X</a>
 
-Get the 6.0.0 release from here.   On Mac bundled with [py2app 0.21](https://py2app.readthedocs.io/en/latest/).  See [release notes](ReleaseNotes-6.0.md) for complete issue list
+Get the 6.0.0 release from here.   On Mac bundled with [py2app 0.21](https://py2app.readthedocs.io/en/latest/).  See [release notes](ReleaseNotes-6.0) for complete issue list
 
 Get the 5.0.1 release from [here](https://github.com/hasii2011/PyUt/wiki/releases/Pyut-5.0.1.zip).    On Mac bundled with [py2app 0.21](https://py2app.readthedocs.io/en/latest/)
 
