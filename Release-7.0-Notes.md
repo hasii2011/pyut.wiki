@@ -1,7 +1,7 @@
 
 Updates since release 7.0;  The Pyut version goes from 6.0.0 to 6.1
 * Update Python import to handle data classes and property annotations
-* Fix image and pdf generation;  Non-functional in previous versions;  Now platform independent and does not depend on any CLIs
+* Fix export image and export pdf options;  Non-functional in previous versions;  Now platform independent and does not depend on any CLIs
 
 
 Actual issues fixed
