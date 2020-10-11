@@ -1,7 +1,7 @@
 The big updates were:
 * Diagrams now have an optional and customizable background grid.  It is on by default
 * Diagrams with large class diagrams displayed methods out of the UML box.  This was a bug in pyumldiagrams.  This required an update
-* There was an annoying bug in that aggregation/composition lines.  On save and reload the diagrams should a default label on each association.
+* There was an annoying bug in that aggregation/composition lines.  On save and reload the diagrams displayed a default label on each association.
 There was a bug on Python reverse engineering the the Antlr Pyut Visitor;  Did not handle complex assignment in constructors.  Thus, we captured invalid instance variables.
 
 ***
