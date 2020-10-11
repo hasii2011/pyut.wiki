@@ -1,6 +1,6 @@
 <link rel="stylesheet" href="retro.css">
 
-# *Pyut Release 5.0* - Python UML Toolkit
+# Python UML Toolkit
 
 ![pyut-logo](pics/pyut-logo.png)
 
