@@ -3,7 +3,8 @@ The big updates were:
 * Diagrams with large class diagrams displayed methods out of the UML box.  This was a bug in pyumldiagrams.  Thus, required update
 * There was an annoying bug in that aggregation/composition lines should a default label.
 
-[196] (https://github.com/hasii2011/PyUt/issues/196) Create Color Enum for Preferences Dialog
+
+* [196] (https://github.com/hasii2011/PyUt/issues/196) Create Color Enum for Preferences Dialog
 
 [195] (https://github.com/hasii2011/PyUt/issues/195) Rename non-conformant package
 [193] (https://github.com/hasii2011/PyUt/issues/193) Breakup PyutPreferences
