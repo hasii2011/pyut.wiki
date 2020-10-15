@@ -7,6 +7,8 @@ The big updates were:
 ***
 
 
+* [199](https://github.com/hasii2011/PyUt/issues/199) "Add ""By-Class"" method parameter display"
+* [198](https://github.com/hasii2011/PyUt/issues/198) Diagram generation not respecting field/method/stereotype display
 * [196](https://github.com/hasii2011/PyUt/issues/196) Create Color Enum for Preferences Dialog
 * [195](https://github.com/hasii2011/PyUt/issues/195) Rename non-conformant package
 * [193](https://github.com/hasii2011/PyUt/issues/193) Breakup PyutPreferences
