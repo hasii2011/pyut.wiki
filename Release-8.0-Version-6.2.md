@@ -8,7 +8,7 @@ The big updates were:
 
 ***
 
-* [207](https://github.com/hasii2011/PyUt/issues/207)Clean up dead code
+* [207](https://github.com/hasii2011/PyUt/issues/207) Clean up dead code
 * [206](https://github.com/hasii2011/PyUt/issues/206) Fix DlgEditClass
 * [205](https://github.com/hasii2011/PyUt/issues/205) Create New splash logo
 * [204](https://github.com/hasii2011/PyUt/issues/204) Refactor resource images
