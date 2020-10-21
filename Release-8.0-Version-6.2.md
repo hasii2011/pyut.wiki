@@ -8,6 +8,7 @@ The big updates were:
 
 ***
 
+* [207](https://github.com/hasii2011/PyUt/issues/207)Clean up dead code
 * [206](https://github.com/hasii2011/PyUt/issues/206) Fix DlgEditClass
 * [205](https://github.com/hasii2011/PyUt/issues/205) Create New splash logo
 * [204](https://github.com/hasii2011/PyUt/issues/204) Refactor resource images
@@ -22,6 +23,7 @@ The big updates were:
 * [191](https://github.com/hasii2011/PyUt/issues/191) Add New Preferences for Alignment Grid
 * [190](https://github.com/hasii2011/PyUt/issues/190) Remove old code from DiagramFrame
 * [189](https://github.com/hasii2011/PyUt/issues/189) Unit test for PyutObject
+* [188](https://github.com/hasii2011/PyUt/issues/188) 'Align to Grid'
 * [186](https://github.com/hasii2011/PyUt/issues/186) Fix aggregation/composition label bug
 * [185](https://github.com/hasii2011/PyUt/issues/185) Update to include latest pyumldiagram
 * [184](https://github.com/hasii2011/PyUt/issues/184) Fix bug in ReverseEngineerPython2
