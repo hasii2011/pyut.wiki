@@ -5,7 +5,6 @@ The big updates were:
 * You can now check to see if there are new updated version of Pyut
 * There is a wxpython native image generation plugin
 * Pyut acts more like a Mac app by moving the About and Exit sub-menu items to the App Menu
-* New option to snap diagram elements to grid
 
 ***
 
