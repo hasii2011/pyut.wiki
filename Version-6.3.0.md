@@ -1,7 +1,7 @@
 The big updates were:
 
 * Pyut now runs on Python 3.9
-* It uses the wxpython 4.1.1 widget set
+* Pyut uses the wxpython 4.1.1 widget set
 * You can now check to see if there are new updated version of Pyut
 * There is a wxpython native image generation plugin
 * Pyut acts more like a Mac app by moving the About and Exit sub-menu items to the App Menu
