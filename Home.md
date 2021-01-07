@@ -2,7 +2,7 @@
 
 # Python UML Toolkit
 
-![pyut-logo](pics/pyut-logo.png)
+<img src="pics/pyut-logo.png" alt="pyut-logo" style="zoom:75%;" />
 
 
 * [Introduction](Introduction)
