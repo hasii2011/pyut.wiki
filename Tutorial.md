@@ -58,7 +58,7 @@ Now we have our first relationship.
 Using the same method, insert links:
 
 *   A Composition link ![ToolboxRelationshipComposition](pics/tools/ToolboxRelationshipComposition.bmp) from `Car` to`Wheel`.
-*   An Aggregation link![ToolboxRelationshipAggregation](pics/tools/ToolboxRelationshipAggregation.bmp) from the `Car` class to the `Passenger` class.
+*   An Aggregation link ![ToolboxRelationshipAggregation](pics/tools/ToolboxRelationshipAggregation.bmp) from the `Car` class to the `Passenger` class.
 *   A Note link ![ToolboxRelationshipNote](pics/tools/ToolboxRelationshipNote.bmp) between `Vehicle` and the note
 *   An Association link ![ToolboxRelationshipAssociation](pics/tools/ToolboxRelationshipAssociation.bmp) between the `Driver` class and the two use cases.
 
