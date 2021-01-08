@@ -4,9 +4,9 @@ This section describes the _Pyut_ Interface and how to use it.
 
 ## <a name="InterfaceUserInterface">User Interface</a>
 
-When launched, _Pyut_ will look like the following figure:
+When launched, _Pyut_ looks something like the following figure:
 
-![PyUt-3.0-Screenshot](pics/PyUt-3.0-Screenshot.png)
+![PyUt-3.0-Screenshot](pics/PyutScreenShotBends.png)
 
 On the left side, you have a *project* tree which displays the currently opened projects and associated diagrams. The menu gives you access to basic actions like import/export, cut/copy/paste, ...
 
@@ -36,7 +36,7 @@ Here are the elements of the file menu :
 
 **1-5** - A list of the last five last most recently opened files
 
-**Exit** -  Exit the program (aka get out of Dodge)
+**Exit** -  Exit the program (aka get out of Dodge);  On Mac OS X this appears as an application menu item.
 
 
 
@@ -60,11 +60,11 @@ Here are the elements of the file menu :
 
 **Index** - Display the help index
 
-**Check for newer version** - Check for newer version on Internet<
+**Check for newer version** - Check for newer version at the Pyut Github site
 
 **Web site** - Launch _PyUt_'s  ([web site](https://github.com/hasii2011/PyUt/wiki))
 
-**About Pyut** - Display the _PyUt_ about box which shows the usual kudos
+**About Pyut** - Display the _PyUt_ about box which shows the usual kudos.  On Mac OS X this appears as an application menu item.
 
 
 
