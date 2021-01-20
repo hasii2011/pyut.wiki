@@ -2,7 +2,7 @@ Major new features
 
 * Updated toolbar cleaner more MAC like; Option to have large icons or small icons in toolbar
 * Added new Text element to allow putting free text in dialogs; Can resize text size, bold and italicize
-* New PyutVersion now include a build number
+* New PyutVersion now includes a build number
 
 
 * [256](https://github.com/hasii2011/PyUt/issues/256) Mediator is in wrong package
