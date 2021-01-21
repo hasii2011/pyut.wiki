@@ -38,7 +38,7 @@ Now we are ready to insert a note to describe the `Vehicle` class. Click the not
 
 We are now ready to place the actor and use cases to describe the interactions between users and the system. 
 
-- Click on the actor tool ![ToolboxActor](pics/tools/ToolboxActor.bmp)
+- Click on the actor tool ![ToolboxActor](pics/tools/ToolboxActor.png)
 - Place it 
 - Assign the actor a name
 
@@ -50,17 +50,17 @@ In this section, we are going to make links between the different components.
 
 Class `Car` inherits from class `Vehicle`
 
-*   Click on the inheritance link button ![ToolboxRelationshipInheritance](pics/tools/ToolboxRelationshipInheritance.bmp) in the toolbar
+*   Click on the inheritance link button ![ToolboxRelationshipInheritance](pics/tools/ToolboxRelationshipInheritance.png) in the toolbar
 *   Click on the class `Car`, then click on the class `Vehicle`
 
 Now we have our first relationship.
 
 Using the same method, insert links:
 
-*   A Composition link ![ToolboxRelationshipComposition](pics/tools/ToolboxRelationshipComposition.bmp) from `Car` to`Wheel`.
-*   An Aggregation link ![ToolboxRelationshipAggregation](pics/tools/ToolboxRelationshipAggregation.bmp) from the `Car` class to the `Passenger` class.
-*   A Note link ![ToolboxRelationshipNote](pics/tools/ToolboxRelationshipNote.bmp) between `Vehicle` and the note
-*   An Association link ![ToolboxRelationshipAssociation](pics/tools/ToolboxRelationshipAssociation.bmp) between the `Driver` class and the two use cases.
+*   A Composition link ![ToolboxRelationshipComposition](pics/tools/ToolboxRelationshipComposition.png) from `Car` to`Wheel`.
+*   An Aggregation link ![ToolboxRelationshipAggregation](pics/tools/ToolboxRelationshipAggregation.png) from the `Car` class to the `Passenger` class.
+*   A Note link ![ToolboxRelationshipNote](pics/tools/ToolboxRelationshipNote.png) between `Vehicle` and the note
+*   An Association link ![ToolboxRelationshipAssociation](pics/tools/ToolboxRelationshipAssociation.png) between the `Driver` class and the two use cases.
 
 We can redefine or remove link parameters by clicking the link.
 
