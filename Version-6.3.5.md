@@ -1,6 +1,15 @@
 Major new features
 
 * Updated toolbar cleaner more MAC like; Option to have large icons or small icons in toolbar
+
+Old Toolbar
+
+![Pyut-Old-Icons](pics/Pyut-Old-Icons.png)
+
+New Toolbar (large)
+
+![Pyut-New-Icons](pics/Pyut-New-Icons.png)
+
 * Added new Text element to allow putting free text in dialogs; Can resize text size, bold and italicize
 * New PyutVersion now includes a build number
 
