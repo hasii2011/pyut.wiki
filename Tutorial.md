@@ -32,7 +32,7 @@ You should see your first class  inyour diagram.  Repeat the same steps to place
 
 ## <a name="TutorialNoteCreation">Note Creation</a>
 
-Now we are ready to insert a note to describe the `Vehicle` class. Click the note tool ![ToolboxNote](pics/tools/ToolboxNote.bmp) and place the note to the right of our class.  Enter the note text and press `Ok`. You will see that you can not read the entire text in the note if the text is too long.  Just resize the note to see all text.
+Now we are ready to insert a note to describe the `Vehicle` class. Click the note tool ![ToolboxNote](pics/tools/ToolboxNote.png) and place the note to the right of our class.  Enter the note text and press `Ok`. You will see that you can not read the entire text in the note if the text is too long.  Just resize the note to see all text.
 
 ##  <a name="TutorialActorUseCaseCreation">Actor and Use Case Creation</a>
 
