@@ -33,6 +33,7 @@ Sets the new remote:
 	git remote -v
 
 Push the changes in your local repository to GitHub.
+Ignore woke instructions from git to create a “main” branch and use that
 
 	git push origin master
 
