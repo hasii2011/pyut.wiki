@@ -31,3 +31,4 @@ The following is the full list of issues fixed in this release
 
 Travis CI confirmation
 
+![Pyut-6.4.0-ReleaseBuild](pics/releases/Pyut-6.4.0-ReleaseBuild.png)
