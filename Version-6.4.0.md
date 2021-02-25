@@ -27,3 +27,7 @@ The following is the full list of issues fixed in this release
 * [203](https://github.com/hasii2011/PyUt/issues/203) Add a Menu "remove bend" feature
 * [80](https://github.com/hasii2011/PyUt/issues/80) Deprecate .withChildren
 
+
+
+Travis CI confirmation
+
