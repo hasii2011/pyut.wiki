@@ -1,4 +1,4 @@
-
+This release stabilized the lollipop interface symbol by allowing it to be zoomed and accounting for implementing class renames.  Additionally, some static constants values were moved to the preferences file for end-user customization.  The rest of the fixes were general stability and maintainability updates
 
 The following issues were either fixed, deferred, or summarily closed
 
