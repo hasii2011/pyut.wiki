@@ -4,10 +4,10 @@
 
 ### <a name="InstallationMacOsX">Mac OS X</a>
 Get the latest release from [here](https://github.com/hasii2011/PyUt/releases). 
-See [release notes](https://github.com/hasii2011/PyUt/wiki/Version-6.3.0) for complete issue list
+See [release notes](https://github.com/hasii2011/PyUt/wiki/Version-6.5.1) for complete issue list
 
 
-![Build](pics/Pyut-ReleaseBuild.png)
+![Build](pics/releases/Pyut-ReleaseBuild.png)
 
 
 
