@@ -3,7 +3,7 @@
 ## <a name="Installation">Installation</a>
 
 ### <a name="InstallationMacOsX">Mac OS X</a>
-Get the 6.3. 0 release from [here](https://github.com/hasii2011/PyUt/releases/tag/6.3.0). 
+Get the latest release from [here](https://github.com/hasii2011/PyUt/releases). 
 See [release notes](https://github.com/hasii2011/PyUt/wiki/Version-6.3.0) for complete issue list
 
 
