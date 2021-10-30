@@ -7,7 +7,7 @@ Get the latest release from [here](https://github.com/hasii2011/PyUt/releases).
 See [release notes](https://github.com/hasii2011/PyUt/wiki/Version-6.3.0) for complete issue list
 
 
-![Build](pics/Pyut-6.3.0-ReleaseBuild.png)
+![Build](pics/Pyut-ReleaseBuild.png)
 
 
 
