@@ -1,4 +1,8 @@
-This was an update longer overdue. Over the last couple of releases I had dropped the editor preferences ([297](https://github.com/hasii2011/PyUt/issues/297)).  How Pyut saved its position was broken as was the preference settings for it ([301](https://github.com/hasii2011/PyUt/issues/301)).  Python reverse engineering was not generating method parameters correctly ([296](https://github.com/hasii2011/PyUt/issues/296))
+This was an update longer overdue. Over the last couple of releases 
+* I had dropped the editor preferences ([297](https://github.com/hasii2011/PyUt/issues/297)).  
+* How Pyut saved its position was broken as was the preference settings for it ([301](https://github.com/hasii2011/PyUt/issues/301)).
+* Python reverse engineering was not generating method parameters correctly ([296](https://github.com/hasii2011/PyUt/issues/296)).
+* Importing of xml documents and in essence saving Pyut diagrams was broken ([294](https://github.com/hasii2011/PyUt/issues/294))
 
 
 The following is the complete resolved issues list
