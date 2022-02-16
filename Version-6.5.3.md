@@ -1,7 +1,7 @@
-This was an update longer overdue
+This was an update longer overdue. Over the last couple of releases I had dropped the editor preferences ([297](https://github.com/hasii2011/PyUt/issues/297)).  How Pyut saved its position was broken as was the preference settings for it ([301](https://github.com/hasii2011/PyUt/issues/301)).  Python reverse engineering was not generating method parameters correctly ([296](https://github.com/hasii2011/PyUt/issues/296))
 
 
-The following were the resolved issued
+The following is the complete resolved issues list
 
 * [311](https://github.com/hasii2011/PyUt/issues/311) Fix crazy TODO in ReverseJava.py
 * [310](https://github.com/hasii2011/PyUt/issues/310) Move Pyut.py to better package
