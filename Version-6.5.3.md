@@ -3,8 +3,6 @@ This was an update longer overdue
 
 The following were the resolved issued
 
-* [287](https://github.com/hasii2011/PyUt/issues/287) Fix Travis CI. ---- REMOVE THIS
-
 * [311](https://github.com/hasii2011/PyUt/issues/311) Fix crazy TODO in ReverseJava.py
 * [310](https://github.com/hasii2011/PyUt/issues/310) Move Pyut.py to better package
 * [309](https://github.com/hasii2011/PyUt/issues/309) Need unit test for ReverseJava
