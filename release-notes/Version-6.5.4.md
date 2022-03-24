@@ -18,8 +18,8 @@
 * [351](https://github.com/hasii2011/PyUt/issues/351) Rename GithubAdapter to GitHubAdapter ♻️ 
 * [350](https://github.com/hasii2011/PyUt/issues/350) Fix mypy warnings in Unit tests 🚨 
 * [349](https://github.com/hasii2011/PyUt/issues/349) Fix new mypy issues. 🚨 
-[348](https://github.com/hasii2011/PyUt/issues/348) Move Pyut.py to org.pyut. ♻️ 🎨 🚨 
-[347](https://github.com/hasii2011/PyUt/issues/347) Preferences rename .textFont to .textFontFamily  ♻️ 
+* [348](https://github.com/hasii2011/PyUt/issues/348) Move Pyut.py to org.pyut. ♻️ 🎨 🚨 
+* [347](https://github.com/hasii2011/PyUt/issues/347) Preferences rename .textFont to .textFontFamily  ♻️ 
 * [346](https://github.com/hasii2011/PyUt/issues/346) OglInterface2 does not turn red when highlighted 🐛 🩹 
 * [344](https://github.com/hasii2011/PyUt/issues/344) Update resources/Kudos.txt. 🥚 
 * [343](https://github.com/hasii2011/PyUt/issues/343) TextFontEnum  should be in graphics model ♻️ 
