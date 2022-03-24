@@ -2,7 +2,7 @@
 
 # Python UML Toolkit
 
-<img src="pics/pyut-logo.png" alt="The great new Pyut Logo" style="vertical-align:middle;margin:0px 50px"/>
+<img src="pics/pyut-logo.png" alt="The great new Pyut Logo" align="middle"/>
 
 
 * [Introduction](Introduction)
@@ -17,7 +17,7 @@
     * <a href = "Tutorial#TutorialClassCreation">Class Creation</a>
     * <a href = "Tutorial#TutorialNoteCreation">Note Creation</a>
     * <a href = "Tutorial#TutorialActorUseCaseCreation"> Actor and Use Case Creation</a>
-    * <a href = "Tutorial#TutorialLinks">Links</a>
+    * <a href = "Tutorial#Tuto	`rialLinks">Links</a>
     * <a href = "Tutorial#TutorialSavingADiagram">Saving a Diagram</a>
     * <a href = "Tutorial#TutorialTheEnd">The End</a>
 * [About this document](About)
