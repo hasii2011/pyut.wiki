@@ -10,7 +10,4 @@ This document presents _Pyut_ (Python UML tool) and is organized as follows:
 
 * * *
 
-[Installation](Installation.md)
-
-
-<a href = "Installation#Installation">Next</a>
+[Next](Installation.md)
