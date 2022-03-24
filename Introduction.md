@@ -9,6 +9,5 @@ This document presents _Pyut_ (Python UML tool) and is organized as follows:
 1. It is followed by a sample in the last section.  
 
 * * *
-* https://github.com/hasii2011/PyUt/wiki/Installation
 
 <a href = "Installation#Installation">Next</a>
