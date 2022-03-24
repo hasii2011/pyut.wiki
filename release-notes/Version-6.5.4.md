@@ -10,11 +10,11 @@
 
  
 * [359](https://github.com/hasii2011/PyUt/issues/359) Fix warning in PyutLink.setType
-* [358](https://github.com/hasii2011/PyUt/issues/358))  Fix PyutVisibilityEnum.toEnum ♻️ 
+* [358](https://github.com/hasii2011/PyUt/issues/358)  Fix PyutVisibilityEnum.toEnum ♻️ 
 * [357](https://github.com/hasii2011/PyUt/issues/357) Fix Dimensions.deSerialize ♻️ 
 * [356](https://github.com/hasii2011/PyUt/issues/356) Fix PyutUtils.strFloatToInt 🎨 ✅ 
 * [354](https://github.com/hasii2011/PyUt/issues/354) Adding 2nd Lollipop Interface fails 🐛 
-* [352](https://github.com/hasii2011/PyUt/issues/352)) Fix warnings in TestStackTraceFormatter ✅ 👽 
+* [352](https://github.com/hasii2011/PyUt/issues/352) Fix warnings in TestStackTraceFormatter ✅ 👽 
 * [351](https://github.com/hasii2011/PyUt/issues/351) Rename GithubAdapter to GitHubAdapter ♻️ 
 * [350](https://github.com/hasii2011/PyUt/issues/350) Fix mypy warnings in Unit tests 🚨 
 * [349](https://github.com/hasii2011/PyUt/issues/349) Fix new mypy issues. 🚨 
