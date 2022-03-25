@@ -3,7 +3,18 @@
 
 ### Significant updates for this version are:
 
-* Blah
+* Our preferences file now ends in .ini instead of .dat;  It is in .ini format
+* When you import Python code Pyut saves the code;  It restores it on export;  You can change the code in Pyut;  This is called round trip engineering for Python code
+* Undo of a class when clicking on toolbar now works
+* Undo of links now workq correctly
+* Command-A is now "Select All" like most OS X applications
+* Errors are now also logged to a Pyut rotating log file
+* Adding of multiple lollipop interfaces to classes failed;  Fixed
+* Selection of lollipop interfaces either by selection or single click causes them to turn red
+* Resizing sequence diagram instances now correctly works
+
+
+
 
 ### The following is the complete resolved issues list
 
