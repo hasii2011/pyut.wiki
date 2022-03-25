@@ -8,9 +8,9 @@
 ### The following is the complete resolved issues list
 
 
- 
+
 * [359](https://github.com/hasii2011/PyUt/issues/359) Fix warning in PyutLink.setType
-* [358](https://github.com/hasii2011/PyUt/issues/358)  Fix PyutVisibilityEnum.toEnum ♻️ 
+* [358](https://github.com/hasii2011/PyUt/issues/358) Fix PyutVisibilityEnum.toEnum ♻️ 
 * [357](https://github.com/hasii2011/PyUt/issues/357) Fix Dimensions.deSerialize ♻️ 
 * [356](https://github.com/hasii2011/PyUt/issues/356) Fix PyutUtils.strFloatToInt 🎨 ✅ 
 * [354](https://github.com/hasii2011/PyUt/issues/354) Adding 2nd Lollipop Interface fails 🐛 
@@ -28,7 +28,7 @@
 * [339](https://github.com/hasii2011/PyUt/issues/339) PyutText should not have graphical attributes 💥 
 * [337](https://github.com/hasii2011/PyUt/issues/337) Model classes should not use preferences ♻️ 
 * [336](https://github.com/hasii2011/PyUt/issues/336) Model classes should not use mediator ♻️ 🔥 
-* [335](https://github.com/hasii2011/PyUt/issues/335)  Correctly process exceptions from IOFile 🎨 
+* [335](https://github.com/hasii2011/PyUt/issues/335) Correctly process exceptions from IOFile 🎨 
 * [334](https://github.com/hasii2011/PyUt/issues/334) Remove ErrorManager Factory method
 * [332](https://github.com/hasii2011/PyUt/issues/332) Write Error Manager logs to rotating log file ✨ 
 * [329](https://github.com/hasii2011/PyUt/issues/329) Fix SD Instance Resize
