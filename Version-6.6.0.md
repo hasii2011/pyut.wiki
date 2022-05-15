@@ -1,7 +1,7 @@
 # Release Notes
 
 Major items done are:
-* Cutting an class now creates a history entry
+* Cutting a class now creates a history entry
 * Fixed bug where once text placed on diagram it could not be moved
 * Fixed bug -- Selecting text should display red boundary
 * Removed obsolete in-line help;  Now point to wiki
