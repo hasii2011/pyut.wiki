@@ -6,7 +6,7 @@ Major items done are:
 * Fixed bug -- Selecting text should display red boundary
 * Removed obsolete in-line help;  Now point to wiki
 * License from changed from LGPL to GPL
-* Lots of internal work to isolate the data model and graphical model in anticipation of 
+* Lots of internal work to isolate the data model and graphical model in anticipation of [Release 7.0.0](https://github.com/hasii2011/PyUt/milestone/19)
 
 
 See the issue list for a complete list
