@@ -9,7 +9,7 @@
 * Undo of links now workq correctly
 * Command-A is now "Select All" like most OS X applications
 * Errors are now also logged to a Pyut rotating log file
-* Adding of multiple lollipop interfaces to classes failed;  Fixed
+* Adding of multiple lollipop interfaces to a class failed;  Fixed
 * Selection of lollipop interfaces either by selection or single click causes them to turn red
 * Resizing sequence diagram instances now correctly works
 
