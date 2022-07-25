@@ -4,7 +4,7 @@ I updated to software license from GPL 3.0 to AGPL 3.0.
 
 I discontinued support for version 8 and 9 of the .put file format.
 
-Additionally, I updated the menu items for the Edit submenu to conform more to Apple guidelines
+Additionally, I updated the menu items for the Edit submenu to conform with Apple guidelines
 
 This will be the last version that includes the built-in plugins as part of this repository.  I am currently migrating the plugins to the pyutplugincore repository.  A precursor to that was externalizing the model and graphics classes to their own repository.  This will allow independent plugin development outside of Pyut
 
