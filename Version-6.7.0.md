@@ -1,12 +1,19 @@
 # Release Notes
 
-I updated to software license from GPL 3.0 to AGPL 3.0.
+Included  a few usability enhancements as noted by the following issues:
 
-I discontinued support for version 8 and 9 of the .put file format.
+* [330](https://github.com/hasii2011/PyUt/issues/330)
+* [369](https://github.com/hasii2011/PyUt/issues/369)
+* [405](https://github.com/hasii2011/PyUt/issues/405)
 
-Additionally, I updated the menu items for the Edit submenu to conform with Apple guidelines
+Additionally, 
+* Updated to software license from GPL 3.0 to AGPL 3.0.
+* Discontinued support for version 8 and 9 of the .put file format.
+* Updated the `Edit submenu` menu items to properly conform with Apple guidelines
 
-This will be the last version that includes the built-in plugins as part of base PyUt repository.  I am currently migrating the plugins to the pyutplugincore repository.  A precursor to that was externalizing the model and graphics classes to their own repository.  This will allow independent plugin development outside of Pyut, followed by a full fledged SDK.
+This will be the last version that includes the built-in plugins as part of base PyUt repository.  I am currently migrating the plugins to the pyutplugincore repository.  A precursor to that was externalizing the model and graphics classes to their own repository.  This will allow independent plugin development outside of Pyut and development full fledged plugin SDK.
+
+The following is the full resolved issues list.
 
 # Resolved Issues
 
