@@ -8,7 +8,7 @@ Additionally, I updated the menu items for the Edit submenu to conform with Appl
 
 This will be the last version that includes the built-in plugins as part of base PyUt repository.  I am currently migrating the plugins to the pyutplugincore repository.  A precursor to that was externalizing the model and graphics classes to their own repository.  This will allow independent plugin development outside of Pyut, followed by a full fledged SDK.
 
-# Resolved Issue
+# Resolved Issues
 
 * [410](https://github.com/hasii2011/PyUt/issues/410) Update License 📝 
 * [409](https://github.com/hasii2011/PyUt/issues/409) Update PyutToPython to generate __init__
