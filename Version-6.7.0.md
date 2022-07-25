@@ -23,7 +23,6 @@ The following is the full resolved issues list.
 * [405](https://github.com/hasii2011/PyUt/issues/405) Association diamonds are too long
 * [404](https://github.com/hasii2011/PyUt/issues/404) Deprecate PyutClass.getStereoType and .setStereoType
 * [403](https://github.com/hasii2011/PyUt/issues/403) Fix graphic when no UML Stereotype 🐛 
-* [402](https://github.com/hasii2011/PyUt/issues/402) Missing StereoType attribute 🐛 
 * [399](https://github.com/hasii2011/PyUt/issues/399) Rearranging fields appears to be broken
 * [397](https://github.com/hasii2011/PyUt/issues/397) Use External pyutmodel and ogl package
 * [394](https://github.com/hasii2011/PyUt/issues/394) Update key dependencies to latest ⬆️ 
