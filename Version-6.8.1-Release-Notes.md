@@ -2,7 +2,9 @@ No functionality updates.  This is just an architecture update of the Pyut UI.
 
 We will use an eventing mechanism to communicate between the UI components.
 
-This is a precursor to integrating external Pyut plugins which depending on an eventing mechanism
+This is a precursor to integrating external Pyut plugins which depending on an eventing mechanism.
+
+Additionally, this version uses the latest wxPython (4.20) and a late version of Python (3.10.6).  We are trying to get on the latest version of our dependencies
 
 The following issues document the above
 
