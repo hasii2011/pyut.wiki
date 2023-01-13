@@ -23,6 +23,8 @@ It has been a while since the previous update.  This was necessary to do many us
 
 * Python 3.10.6
 * wxPython 4.2
+* All dialogs are SizedDialogs
+* Removed duplicated code with respect to advanced lists
 
 ## Fixed Issues
 
