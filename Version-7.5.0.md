@@ -1,6 +1,6 @@
 # Release Notes Version 7.5.0
 
-It has been a while since the previous update.  This was necessary to do many user interface improvements.  These include the following:
+It has been a while since the previous update.  This was necessary to do many user interface improvements and internal code refactoring.  These include the following:
 
 * Pyut uses the standard wxPython FileHistory mechanism instead of a home grown version
 
