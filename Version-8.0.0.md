@@ -4,7 +4,9 @@ This release concentrated on upgrading pyut's kryponite, sequence diagrams.  The
 
 ## Behavior Change
 
-Pyut no longer allows multiple instances
+* Pyut no longer allows multiple instances
+* Pyut does not support _dark mode_, yet. This is not really a change, I am just documenting
+
 
 ## # Fixed Issues
 
