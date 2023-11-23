@@ -16,28 +16,28 @@ Other significant updates
 - All software components are now updated to Python 3.11.5
 - Fixed bug where incorrect UML objects were deleted
 - Fixed bug where Pyut allowed deletion of association Labels
-- Fixed bug where association labels are not deleted when link is deleted
+- Fixed bug where association label are not deleted when link is deleted
 
 
 
 
 ### Pyut
 
-- [#526](https://github.com/hasii2011/pyut/issues/526) Failed label delete causes diagram to be marked as "modified"
-- [#525](https://github.com/hasii2011/pyut/issues/525)  pyutplugins update
-- [#523](https://github.com/hasii2011/pyut/issues/523)  Aggregation linkage is backward
-- [#522](https://github.com/hasii2011/pyut/issues/522)  Deletion of object is whacked out
-- [#519](https://github.com/hasii2011/pyut/issues/519)  Fix Manual Test -- TestToolboxFrame
-- [#518](https://github.com/hasii2011/pyut/issues/518)  Fix app window does not come to forefront
-- [#517](https://github.com/hasii2011/pyut/issues/517)  Enforce that source of note link is note and destination is class
-- [#516](https://github.com/hasii2011/pyut/issues/516)  Sample Ogl/Pyut Model classes not working
-- [#515](https://github.com/hasii2011/pyut/issues/515)  Update to get V11 XML updates
-- [#514](https://github.com/hasii2011/pyut/issues/514)  Update to Python 3.11.5
-- [#513](https://github.com/hasii2011/pyut/issues/513)  Use updated version mechanism
-- [#512](https://github.com/hasii2011/pyut/issues/512)  Update Dependencies
-- [#510](https://github.com/hasii2011/pyut/issues/510)  Fix deprecated .makeSuite method call
-- [#509](https://github.com/hasii2011/pyut/issues/509)  Handle "open-document" Apple event.
-- [#312](https://github.com/hasii2011/pyut/issues/312)  Use standard unittest method to 'find' tests ✅
+[#526](https://github.com/hasii2011/pyut/issues/526) Failed label delete causes diagram to be marked as "modified"<br>
+[#525](https://github.com/hasii2011/pyut/issues/525)  pyutplugins update<br>
+[#523](https://github.com/hasii2011/pyut/issues/523)  Aggregation linkage is backward<br>
+[#522](https://github.com/hasii2011/pyut/issues/522)  Deletion of object is whacked out<br>
+[#519](https://github.com/hasii2011/pyut/issues/519)  Fix Manual Test -- TestToolboxFrame<br>
+[#518](https://github.com/hasii2011/pyut/issues/518)  Fix app window does not come to forefront<br>
+[#517](https://github.com/hasii2011/pyut/issues/517)  Enforce that source of note link is note and destination is class<br>
+[#516](https://github.com/hasii2011/pyut/issues/516)  Sample Ogl/Pyut Model classes not working<br>
+[#515](https://github.com/hasii2011/pyut/issues/515)  Update to get V11 XML updates<br>
+[#514](https://github.com/hasii2011/pyut/issues/514)  Update to Python 3.11.5<br>
+[#513](https://github.com/hasii2011/pyut/issues/513)  Use updated version mechanism<br>
+[#512](https://github.com/hasii2011/pyut/issues/512)  Update Dependencies<br>
+[#510](https://github.com/hasii2011/pyut/issues/510)  Fix deprecated .makeSuite method call<br>
+[#509](https://github.com/hasii2011/pyut/issues/509)  Handle "open-document" Apple event<br>
+[#312](https://github.com/hasii2011/pyut/issues/312)  Use standard unittest method to 'find' tests ✅<br>
 
 
 ### PyutPlugins
