@@ -21,9 +21,10 @@ Other significant updates
 
 
 
-### Pyut
+### Put
 
 [#526](https://github.com/hasii2011/pyut/issues/526) Failed label delete causes diagram to be marked as "modified"
+
 [#525](https://github.com/hasii2011/pyut/issues/525)  pyutplugins update
 [#523](https://github.com/hasii2011/pyut/issues/523)  Aggregation linkage is backward
 [#522](https://github.com/hasii2011/pyut/issues/522)  Deletion of object is whacked out
