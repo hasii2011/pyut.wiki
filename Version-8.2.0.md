@@ -2,7 +2,7 @@
 
 
 
-This release was a longer time coming than most recent releases.  The bump in versions number does not capture the
+This release was a longer time delivering than most releases.  The bump in versions number does not capture the
 update.  Mainly because I rushed features in, I had some bugs that had crept in that were necessary to
 correct.  This also meant that I had re-architect some of the plugins to allow faster and better feature implementation
 and updates.   That work is not yet complete but, I have fixed the significant defects that had crept in.
@@ -11,12 +11,13 @@ Other significant updates
 
 - PDF generation is much much better (See issues associated with PyUmlDiagrams)
 - "Open Document" from Finder works as expected now
-- Enforce source and destinations for Aggregations, Note Links, etc
-- Then XML format has been revision'ed to Version 11;  Has more intuitve names
+- Enforce source and destinations for Aggregations, Inheritance, Interfaces and Note Links
+- The XML format has been revision'ed to Version 11;  Has more intuitve names
 - All software components are now updated to Python 3.11.5
 - Fixed bug where incorrect UML objects were deleted
 - Fixed bug where Pyut allowed deletion of association Labels
-- Fixed bug where association label are not deleted when link is deleted
+- Fixed bug where association labels were not deleted when the association link was deleted
+- Fixed bug where moving links or OglAssociation labels did not mark the diagram as 'changed'
 
 ------
 
@@ -25,11 +26,14 @@ The following sections chronicle the specific issues that were fixed since the p
 
 ### Pyut
 
+[#530](https://github.com/hasii2011/pyut/issues/530) Handle splines when restoring a delete 🐛 
+[#529](https://github.com/hasii2011/pyut/issues/529) Link cardinalities not restored on undo of delete link 
+[#528](https://github.com/hasii2011/pyut/issues/528) Problem undoing links with bends 🐛 ß
 [#526](https://github.com/hasii2011/pyut/issues/526) Failed label delete causes diagram to be marked as "modified"<br>
 [#525](https://github.com/hasii2011/pyut/issues/525)  pyutplugins update<br>
 [#523](https://github.com/hasii2011/pyut/issues/523)  Aggregation linkage is backward<br>
 [#522](https://github.com/hasii2011/pyut/issues/522)  Deletion of object is whacked out<br>
-[#519](https://github.com/hasii2011/pyut/issues/519)  Fix Manual Test -- TestToolboxFrame<br>
+[#520](https://github.com/hasii2011/pyut/issues/520) Deleting links does not delete labels <br>[#519](https://github.com/hasii2011/pyut/issues/519)  Fix Manual Test -- TestToolboxFrame<br>
 [#518](https://github.com/hasii2011/pyut/issues/518)  Fix app window does not come to forefront<br>
 [#517](https://github.com/hasii2011/pyut/issues/517)  Enforce that source of note link is note and destination is class<br>
 [#516](https://github.com/hasii2011/pyut/issues/516)  Sample Ogl/Pyut Model classes not working<br>
@@ -38,7 +42,7 @@ The following sections chronicle the specific issues that were fixed since the p
 [#513](https://github.com/hasii2011/pyut/issues/513)  Use updated version mechanism<br>
 [#512](https://github.com/hasii2011/pyut/issues/512)  Update Dependencies<br>
 [#510](https://github.com/hasii2011/pyut/issues/510)  Fix deprecated .makeSuite method call<br>
-[#509](https://github.com/hasii2011/pyut/issues/509)  Handle "open-document" Apple event<br>
+[#509](https://github.com/hasii2011/pyut/issues/509)  Handle "open-document" Apple event<br> [#505](https://github.com/hasii2011/pyut/issues/505) Nothing opens from Finder "Open with" <br>
 [#312](https://github.com/hasii2011/pyut/issues/312)  Use standard unittest method to 'find' tests ✅<br>
 
 
@@ -96,7 +100,7 @@ The following sections chronicle the specific issues that were fixed since the p
 
 ### Ogl
 
-[#86](https://github.com/hasii2011/ogl/issues/86)  Put in debug reporting for OglAssociationLabel<br>
+[#90](https://github.com/hasii2011/ogl/issues/90)  Deprecated a few more methods<br>[#89](https://github.com/hasii2011/ogl/issues/89)  Moving association label fails to mark diagram as modified 🐛<br>[#86](https://github.com/hasii2011/ogl/issues/86)  Put in debug reporting for OglAssociationLabel<br>
 [#82](https://github.com/hasii2011/ogl/issues/82)  Get better dependency 🚑<br>
 [#81](https://github.com/hasii2011/ogl/issues/81)  Update dependencies<br>
 [#80](https://github.com/hasii2011/ogl/issues/80)  Remove OglAssociationLabel.oglPosition<br>
