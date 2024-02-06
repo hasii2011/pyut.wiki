@@ -16,10 +16,10 @@ The following is the list of additional closed issues
 [541](hasii2011/pyut/issue/541) Preferences: Diagrams Directory Text Input not updated
 
 ## PyutPlugins
-[110](hasii2011/pyutplugins/issue/110)  Update LinkMakerMixin with temp fix
-[108](hasii2011/pyutplugins/issue/108)  Get updated Python lexer/parser
-[99](hasii2011/pyutplugins/issue/ 99)    Python import should handle associations
-[95](hasii2011/pyutplugins/issue/95) Python 3.12.0 parser (PEG)
+[110](hasii2011/pyutplugins/issue/110) Update LinkMakerMixin with temp fix<br>
+[108](hasii2011/pyutplugins/issue/108) Get updated Python lexer/parser<br>
+[99](hasii2011/pyutplugins/issue/ 99)  Python import should handle associations<br>
+[95](hasii2011/pyutplugins/issue/95)   Python 3.12.0 parser (PEG)<br>
 
 ## OglIo
 [55](hasii2011/oglio/issue/55)  Update Dependencies
@@ -33,6 +33,6 @@ The following is the list of additional closed issues
 
 ## Pyut Model V2
 
-[5](hasii2011/pyutmodelv2/issue/5)   Add "enumeration" to PyutStereotype
-[4](hasii2011/pyutmodelv2/issue/4)   Add type PyutClasses to PyutClas
-[2](hasii2011/pyutmodelv2/issue/ 2)   Update codeallybasic dependency
+[5](hasii2011/pyutmodelv2/issue/5)   Add "enumeration" to PyutStereotype<br>
+[4](hasii2011/pyutmodelv2/issue/4)   Add type PyutClasses to PyutClas<br>
+[2](hasii2011/pyutmodelv2/issue/ 2)  Update codeallybasic dependency<br>
