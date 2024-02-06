@@ -27,6 +27,7 @@ The following sections chronicle the specific issues that were fixed since the p
 ### Pyut
 
 [#530](https://github.com/hasii2011/pyut/issues/530) Handle splines when restoring a delete 🐛
+
 [#529](https://github.com/hasii2011/pyut/issues/529) Link cardinalities not restored on undo of delete link 
 [#528](https://github.com/hasii2011/pyut/issues/528) Problem undoing links with bends 🐛
 [#526](https://github.com/hasii2011/pyut/issues/526) Failed label delete causes diagram to be marked as "modified"<br>
