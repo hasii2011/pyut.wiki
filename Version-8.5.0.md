@@ -12,8 +12,8 @@ The following is the list of additional closed issues
 
 ## Pyut
 
-[542](hasii2011/pyut/issues/542) Name an Interface as implements<br>
-[541](hasii2011/pyut/issues/541) Preferences: Diagrams Directory Text Input not updated
+[542](https://github.com/hasii2011/pyut/issues/542) Name an Interface as implements<br>
+[541](https://github.com/hasii2011/pyut/issues/541) Preferences: Diagrams Directory Text Input not updated
 
 ## PyutPlugins
 [110](hasii2011/pyutplugins/issues/110) Update LinkMakerMixin with temp fix<br>
