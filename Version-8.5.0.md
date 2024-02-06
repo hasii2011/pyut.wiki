@@ -12,7 +12,7 @@ The following is the list of additional closed issues
 
 ## Pyut
 
-[542](hasii2011/pyut/issue/542) Name an Interface as implements
+[542](hasii2011/pyut/issue/542) Name an Interface as implements<br>
 [541](hasii2011/pyut/issue/541) Preferences: Diagrams Directory Text Input not updated
 
 ## PyutPlugins
