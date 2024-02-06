@@ -22,17 +22,17 @@ The following is the list of additional closed issues
 [95](hasii2011/pyutplugins/issues/95)   Python 3.12.0 parser (PEG)<br>
 
 ## OglIo
-[55](hasii2011/oglio/issues/55)  Update Dependencies
+[55](https://github.com/hasii2011/oglio/issues/55)  Update Dependencies
 
 
 ## UntanglePyut
-[76](hasii2011/untanglepyut/issues/76) Use common constants
+[76](https://github.com/hasii2011/untanglepyut/issues/76) Use common constants
 
 ## Ogl
-[103](hasii2011/ogl/issues/103) OglInterface has undisplayed label
+[103](https://github.com/hasii2011/ogl/issues/103) OglInterface has undisplayed label
 
 ## Pyut Model V2
 
-[5](hasii2011/pyutmodelv2/issues/5)   Add "enumeration" to PyutStereotype<br>
-[4](hasii2011/pyutmodelv2/issues/4)   Add type PyutClasses to PyutClas<br>
-[2](hasii2011/pyutmodelv2/issues/2)  Update codeallybasic dependency<br>
+[5](https://github.com/hasii2011/pyutmodelv2/issues/5)   Add "enumeration" to PyutStereotype<br>
+[4](https://github.com/hasii2011/pyutmodelv2/issues/4)   Add type PyutClasses to PyutClas<br>
+[2](https://github.com/hasii2011/pyutmodelv2/issues/2)  Update codeallybasic dependency<br>
