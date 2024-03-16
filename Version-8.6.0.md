@@ -4,6 +4,8 @@ The primary enhancement to this version is a new plugin that allows developers t
 
 Force directed layout algorithms are also known as spring-embedder or energy-based placement algorithms.  They arrange graphs in an organic and aesthetically pleasing manner  The new plugins is based on an [article](https://www.brad-smith.info/blog/archives/129) by Brad Smith and is essentially a Python port of that C# code
 
+The following are the additional issues addressed in this release
+
 hasii2011/pyut
 ---------------------
 &nbsp;
