@@ -1,8 +1,8 @@
 # Release Notes
 
-The primary enhancement to this version 
+The primary enhancements to this version are:
 
-- Is a new plugin that allows the developer to auto-create orthogonal routing lines. This new capability allows the developer to select the specific UML elements and lines that are considered by the algorithm.  This is very useful in that it minimizes the need to manually route lines.
+- A new plugin that allows the developer to auto-create orthogonal routing lines. This new capability allows the developer to select the specific UML elements and lines that are considered by the algorithm.  This is very useful in that it minimizes the need to manually route lines.
 - Pyut added an option to auto-resize classes to fit their contents
 - Pyut added a sanity check to lollipop interfaces.  They are now correctly shared if multiple classes implement them.  This necessitated a change in the edit dialog for those types of interfaces
 - Mermaid export now supports lollipop interfaces
