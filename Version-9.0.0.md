@@ -6,11 +6,11 @@ The primary enhancements to this version are:
 - Pyut added an option to auto-resize classes to fit their contents
 - Pyut added a sanity check to lollipop interfaces.  They are now correctly shared if multiple classes implement them.  This necessitated a change in the edit dialog for those types of interfaces
 - Mermaid export now supports lollipop interfaces
-- The layout save and restore plugin has be reactivated.  This allows a user to save a layout for a particular diagram and restore it at a later point.
+- The layout save and restore plugin has been reactivated.  This allows a user to save a layout for a particular diagram and restore it at a later point.
 
-The following are the additional issues addressed in this release
+The following are the additional issues addressed in this release.
 
-github.com/hasii2011/pyut
+hasii2011/pyut
 ---------------------
 &nbsp;
 * [553](https://github.com/hasii2011/pyut/issues/553) Frame popup menu pops up after right click on class 
@@ -27,7 +27,7 @@ github.com/hasii2011/pyut
 
 
 ---------------------
-github.com/hasii2011/pyutplugins
+hasii2011/pyutplugins
 ---------------------
 &nbsp;
 * [115](https://github.com/hasii2011/pyutplugins/issues/115) OrthogonalConnectorAdapter has hard coded value 
@@ -41,7 +41,7 @@ github.com/hasii2011/pyutplugins
 
 
 ---------------------
-github.com/hasii2011/ogl
+hasii2011/ogl
 ---------------------
 &nbsp;
 * [112](https://github.com/hasii2011/ogl/issues/112) Update RectangleShape.Inside() 
@@ -54,7 +54,7 @@ github.com/hasii2011/ogl
 
 ---------------------
 
-github.com/hasii2011/pyutmodelv2
+hasii2011/pyutmodelv2
 ---------------------
 &nbsp;
 * [6](https://github.com/hasii2011/pyutmodelv2/issues/6) Implement PyutInterface equality 
@@ -62,7 +62,7 @@ github.com/hasii2011/pyutmodelv2
 
 ---------------------
 
-github.com/hasii2011/py-orthogonal-routing
+hasii2011/py-orthogonal-routing
 ---------------------
 &nbsp;
 * [2](https://github.com/hasii2011/py-orthogonal-routing/issues/2) Expand configuration options 
