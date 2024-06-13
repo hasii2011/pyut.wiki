@@ -8,6 +8,8 @@ The primary enhancements to this version are:
 - Mermaid export now supports lollipop interfaces
 - The layout save and restore plugin has been reactivated.  This allows a user to save a layout for a particular diagram and restore it at a later point.
 
+See the [demonstration video](https://youtu.be/PCdCPIISgPo)
+
 The following are the additional issues addressed in this release.
 
 hasii2011/pyut
