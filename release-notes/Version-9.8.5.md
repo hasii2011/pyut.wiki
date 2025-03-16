@@ -6,7 +6,7 @@ A minor release with only a couple  user visible enhancements.
 
 *   Pyut now more strictly enforces which UML types can appear on each diagram
 *   Orthogonal connector routing provides better diagnostics when routing of a particular line fails.  Additionally, Pyut can provide graphical diagnostic output
-*   Fixed a bug where checking for a new version of of Pyut was failing.
+*   Fixed a bug where checking for a new version of Pyut was failing.
 
 pyut
 ---------------------
